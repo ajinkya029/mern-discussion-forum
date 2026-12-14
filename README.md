@@ -113,7 +113,7 @@ mern-discussion-forum/
 ### 1. Clone the Repository
 
 ```bash
-git clone https://github.com/YOUR_USERNAME/MERN-Discussion-Forum.git
+git clone https://github.com/ajinkya029/mern-discussion-forum.git
 ```
 
 ### 2. Navigate to the Project
